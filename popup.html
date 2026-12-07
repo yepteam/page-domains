@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Домены страницы</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="title">
+      <strong>Домены</strong>
+      <span id="count" class="count">0</span>
+    </div>
+    <label class="sort"><input type="checkbox" id="sort"> по алфавиту</label>
+  </header>
+
+  <div id="host" class="host"></div>
+
+  <textarea id="list" readonly spellcheck="false" wrap="off"></textarea>
+
+  <p id="note" class="note" hidden>
+    Расширение не видело загрузку этой страницы (она открыта до его запуска или из кэша) — список может быть неполным.
+    <a href="#" id="reload">Перезагрузить страницу</a>
+  </p>
+
+  <footer>
+    <button id="copy" type="button">Скопировать</button>
+    <span id="status" class="status" aria-live="polite"></span>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
